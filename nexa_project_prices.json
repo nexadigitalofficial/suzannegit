@@ -284,7 +284,7 @@
    "1+1",
    "2+1"
   ],
-  "description": "NEVA - START BRAVO - 15930 ADA 1 PARSEL SATIŞ TAKİP LİSTESİ 6.KAT | KOMŞU PARSEL | YOL | YOL 41 | 40 | 39 6.800.000 ₺ | 6.750.000 ₺ 1+1 | 2+1 1+1 6.750.000 ₺ 42 | ASANSÖR | ASANSÖR | 38 MERDİVEN 6.700.000 ₺ 2+1 | 2+1 37 6.550.000 ₺ | 6.550.000 ₺ 2+1 KOMŞU PARSEL 5.KAT | KOMŞU PARSEL | YOL | YOL 35 | 34 - L.O. | 33 - H.",
+  "description": "NEVA - START BRAVO - 15930 ADA 1 PARSEL SATIŞ TAKİP LİSTESİ 6.KAT | KOMŞU PARSEL | YOL | YOL 41 - E.O. | 40 - M.E. | 39 - E.O. 6.800.000 ₺ | 6.750.000 ₺ 1+1 | 2+1 1+1 6.750.000 ₺ 42 - F.B. | ASANSÖR | ASANSÖR | 38 - E.O. MERDİVEN 6.700.000 ₺ 2+1 | 2+1 37 - E.O. SATILDI | 6.550.000 ₺ 2+1 KOMŞU PARSEL 5.KAT | KOMŞU PARSE",
   "chunk_count": 11
  },
  "VIP AKADEMİ 2": {
@@ -874,5 +874,25 @@
   ],
   "description": "GİRİŞ - YOL - KUZEY BATI CEPHE YÖNÜ | YOL - KUZEY DOĞU CEPHE YÖNÜ | YOL - GÜNEY BATI CEPHE YÖNÜ 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 3+1 | 3+1 | 3+1 | 3+1 | 3+1 | 3+1 | 3+1 | 3+1 | 3+1 | 3+1 | 3+1 6.480.000 ₺ | 6.300.000 ₺ | 6.240.000 ₺ | 6.300.000 ₺ | 6.240.000 ₺ | 6.300.000 ₺ | 6.240.000 ₺ | 6.300.000 ₺ | 6.24",
   "chunk_count": 2
+ },
+ "VALENS ÇAKIRLAR": {
+  "title": "VALENS ÇAKIRLAR",
+  "price_display": "₺4.075.000 - ₺3.750.000",
+  "price_min": 4075000,
+  "price_max": 3750000,
+  "down_payment": "2.037.500 TL (%50)",
+  "installment_terms": "24-36 Ay Vade",
+  "delivery_months": 24,
+  "teslim_ay": 24,
+  "rooms": [
+   "1+1",
+   "2+1"
+  ],
+  "room_types": [
+   "1+1",
+   "2+1"
+  ],
+  "description": "63449 ADA 6 PARSEL KAT PAYLAŞIM LİSTESİ KOMŞU PARSEL | KOMŞU PARSEL ÜST YOL | ALT YOL | ÜST YOL | ALT YOL 108 | 114 | 92 | 93 | B BLOK 4.KAT | 99 | 100 1+1 | 109 | 110 | 111 | 112 | 113 | 1+1 | 1+1 | 1+1 | 1+1 | 1+1 SATILDI | 1+1 | 1+1 | 1+1 | 1+1 | 1+1 | SATILDI | SATILDI | SATILDI | SATILDI | SATILDI 107 | 4.200.000 ",
+  "chunk_count": 4
  }
 }
