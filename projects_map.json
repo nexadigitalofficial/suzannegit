@@ -88,10 +88,10 @@
     "url": "/stream/video/cbvip-prj-35"
    }
   ],
-  "drive_pdf_preview": "https://drive.google.com/file/d/163xERuOhbSYpzbOdYja6GZuZkku60JF0/preview",
+  "drive_pdf_preview": "https://drive.google.com/file/d/1mmnC3Q8EbJOVBLSMVJqw3fB1n3mDImXC/preview",
   "drive_video_preview": "https://drive.google.com/file/d/1lpwMZB_K0bIK-EuQ32kTq_zzY1WWqNCr/preview",
   "drive_vid_id": "1lpwMZB_K0bIK-EuQ32kTq_zzY1WWqNCr",
-  "drive_pdf_id": "163xERuOhbSYpzbOdYja6GZuZkku60JF0",
+  "drive_pdf_id": "1mmnC3Q8EbJOVBLSMVJqw3fB1n3mDImXC",
   "thumbnail": "/static/img/video_thumbs/video_thumb_35.jpg",
   "image": "/static/img/video_thumbs/video_thumb_35.jpg",
   "price_display": "₺432.000 - ₺475.000",
@@ -1734,11 +1734,11 @@
   "media_mode": "local",
   "presentations": [],
   "videos": [],
-  "drive_pdf_preview": "",
-  "drive_video_preview": "",
-  "drive_vid_id": "",
-  "drive_pdf_id": "",
-  "thumbnail": "",
+  "drive_pdf_preview": "https://drive.google.com/file/d/1bjlfFW3iaPygq-UHF8o6o6_lg9fMD5OF/preview",
+  "drive_video_preview": "https://drive.google.com/file/d/12WOmOmlKs6avXEYMVfFvWXhDY_lJRMF6/preview",
+  "drive_vid_id": "12WOmOmlKs6avXEYMVfFvWXhDY_lJRMF6",
+  "drive_pdf_id": "1bjlfFW3iaPygq-UHF8o6o6_lg9fMD5OF",
+  "thumbnail": "https://drive.google.com/thumbnail?id=1z3A4A5qWqazee4MpWcfCYYsUOHCb8INR&sz=w1000",
   "image": "",
   "price_display": "₺3.700.000 - ₺6.775.000",
   "price": "₺3.700.000 - ₺6.775.000",
@@ -1759,7 +1759,8 @@
   "parsel_no": "",
   "tkgm_verified": false,
   "category": "Markalı Konut Projesi",
-  "description": ""
+  "description": "",
+  "drive_thumbnail": "https://drive.google.com/thumbnail?id=1z3A4A5qWqazee4MpWcfCYYsUOHCb8INR&sz=w1000"
  },
  {
   "id": "cbvip-prj-26",
