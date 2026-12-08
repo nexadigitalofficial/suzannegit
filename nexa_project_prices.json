@@ -303,7 +303,7 @@
    "1+1"
   ],
   "description": "VIP AKADEMİ 2 SATIŞ TAKİP LİSTESİ 5.KAT | DOĞU CEPHE KUZEY CEPHE - YOL | GÜNEY CEPHE 96 | PEYZAJ - OYUN ALANI 1+1 2.690.000 ₺ 97 | KAT HOLÜ | 95 1+1 | 1+1 2.690.000 ₺ | 2.690.000 ₺ 98 | MERDİVEN ASANSÖR | 94 | 93 | 92 | MERDİVEN ASANSÖR | 91 | 90 1+1 | 1+1 | 1+1 | 1+1 | 1+1 | 1+1 2.690.000 ₺ | 2.690.000 ₺ | SATILDI | S",
-  "chunk_count": 88
+  "chunk_count": 91
  },
  "MONZA MOON": {
   "title": "MONZA MOON",
@@ -894,5 +894,25 @@
   ],
   "description": "63449 ADA 6 PARSEL KAT PAYLAŞIM LİSTESİ KOMŞU PARSEL | KOMŞU PARSEL ÜST YOL | ALT YOL | ÜST YOL | ALT YOL 108 | 114 | 92 | 93 | B BLOK 4.KAT | 99 | 100 1+1 | 109 | 110 | 111 | 112 | 113 | 1+1 | 1+1 | 1+1 | 1+1 | 1+1 SATILDI | 1+1 | 1+1 | 1+1 | 1+1 | 1+1 | SATILDI | SATILDI | SATILDI | SATILDI | SATILDI 107 | 4.200.000 ",
   "chunk_count": 4
+ },
+ "NOA ANKARA": {
+  "title": "NOA ANKARA",
+  "price_display": "Fiyat Sorunuz",
+  "price_min": null,
+  "price_max": null,
+  "down_payment": "Peşin / Görüşülür",
+  "installment_terms": "24-36 Ay Vade",
+  "delivery_months": 24,
+  "teslim_ay": 24,
+  "rooms": [
+   "1+1",
+   "2+1"
+  ],
+  "room_types": [
+   "1+1",
+   "2+1"
+  ],
+  "description": "5.KAT | GÜNEY BATI CEPHE - BULVAR YÖNÜ GÜNEY DOĞU CEPHE - KOMŞU PARSEL | KUZEY BATI CEPHE - KOMŞU PARSEL KAT HOLÜ A-148 | A-149 | TERAS 2+1 | 2+1 TERASLI SATILDI | 8.100 ₺ | 2+1 | 1+1 | 1+1 | 1+1 | 1+1 | 2+1 | 2+1 0 ₺ | 0 ₺ | 0 ₺ | 0 ₺ | 0 ₺ | 0 ₺ | 0 ₺ MERDİVEN ASANSÖR | 1+1 | KAT HOLÜ A-147 | 0 ₺ | MERDİVEN ASANSÖR |",
+  "chunk_count": 10
  }
 }
