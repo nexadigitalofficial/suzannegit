@@ -1,10 +1,7 @@
 {
- "ts": "2026-12-10T16:52:38",
+ "ts": "2026-12-11T18:09:58",
  "agent": "Susanne Tenekecioğlu (17983)",
  "fetched": 3,
- "upserted": 1,
- "errors": [
-  "https://www.cb.com.tr/ankara-cubuk-esenboga-merkez-satilik/daire/369451: database is locked",
-  "https://www.cb.com.tr/ankara-cubuk-esenboga-merkez-satilik/daire/369450: database is locked"
- ]
+ "upserted": 3,
+ "errors": []
 }
