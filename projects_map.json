@@ -201,10 +201,10 @@
   ],
   "has_presentation": true,
   "has_video": true,
-  "price_display": "₺1.675.000 - ₺3.025.000",
+  "price_display": "₺1.675.000 - ₺3.175.000",
   "price_numeric": 1675000,
   "price_min": 1675000,
-  "price_max": 3025000,
+  "price_max": 3175000,
   "down_payment": "825.000 TL (%50)",
   "video_file": "TANITIM - VIP UNIVERSITE.mp4",
   "tanitim_cloud_url": "/stream/video/cbvip-prj-20",
@@ -238,7 +238,7 @@
   "category": "Markalı Konut Projesi",
   "sales_highlights": "Garantili öğrenci/akademisyen kiralama talebi, yerden ısıtma, 3lü ankastre.",
   "delivery_display": "24 Ay Teslim",
-  "price": "₺1.675.000 - ₺3.025.000",
+  "price": "₺1.675.000 - ₺3.175.000",
   "drive_thumbnail": "https://drive.google.com/thumbnail?id=19ec5cVcdjWLyp6JCNl4WZt_py0POPSEY&sz=w1000"
  },
  {
@@ -514,10 +514,10 @@
   "drive_pdf_id": "1Wjh7GumeDHLVmurs4v6CICZBWhJzMmNB",
   "media_mode": "cloud_preview",
   "name": "IDEA - START BRAVO",
-  "price_display": "₺1.990.000 - ₺3.875.000",
+  "price_display": "₺1.990.000 - ₺4.025.000",
   "price_numeric": 1990000,
   "price_min": 1990000,
-  "price_max": 3875000,
+  "price_max": 4025000,
   "down_payment": "1.050.000 TL (%50)",
   "il": "Ankara",
   "ilce": "Etimesgut",
@@ -541,7 +541,7 @@
   "sales_highlights": "208 Dairelik butik konsept, 15 ay faizsiz ödeme kolaylığı, merkezi konum.",
   "delivery_display": "15 Ay Teslim",
   "description": "208 Dairelik butik konsept, 15 ay faizsiz ödeme kolaylığı, merkezi konum.",
-  "price": "₺1.990.000 - ₺3.875.000",
+  "price": "₺1.990.000 - ₺4.025.000",
   "drive_thumbnail": "https://drive.google.com/thumbnail?id=1VpQ0O3b2wrtptr6nomitJ3Je1YzJ2-u0&sz=w1000"
  },
  {
@@ -1546,70 +1546,6 @@
   "drive_thumbnail": "https://drive.google.com/thumbnail?id=1dZ9jbBS3gzcj8C0jrQYjq98zkOjdTVrP&sz=w1000"
  },
  {
-  "id": "cbvip-prj-30",
-  "db_id": 18,
-  "title": "VIVA - START BRAVO",
-  "folder_name": "VIVA - START BRAVO",
-  "folder_path": "projeler/VIVA - START BRAVO",
-  "has_presentation": true,
-  "has_video": true,
-  "media_mode": "local",
-  "presentations": [
-   {
-    "filename": "SUNUM - VIVA - START BRAVO eylül.pdf",
-    "url": "/stream/pdf/cbvip-prj-30"
-   },
-   {
-    "filename": "SUNUM - VIVA - START BRAVO.pdf",
-    "url": "/stream/pdf/cbvip-prj-30"
-   }
-  ],
-  "videos": [
-   {
-    "filename": "TANITIM - VIVA - START BRAVO eylül.mp4",
-    "url": "/stream/video/cbvip-prj-30"
-   },
-   {
-    "filename": "SLIDESHOW - VIVA - START BRAVO.mp4",
-    "url": "/stream/video/cbvip-prj-30"
-   },
-   {
-    "filename": "TANITIM - VIVA - START BRAVO.mp4",
-    "url": "/stream/video/cbvip-prj-30"
-   }
-  ],
-  "drive_pdf_preview": "https://drive.google.com/file/d/1YwzKSI7vJUv6syUQeOye6PYshUxSTwrw/preview",
-  "drive_video_preview": "https://drive.google.com/file/d/1ltgRxCObY09eLwCbdaPPAobGs44D7VCf/preview",
-  "price_display": "₺3.450.000 - ₺5.750.000",
-  "price": "₺3.450.000 - ₺5.750.000",
-  "location": "Çubuk, Ankara",
-  "location_full": "Ankara / Çubuk / Protokol Yolu",
-  "room_info": "1+1, 2+1",
-  "price_numeric": 3450000,
-  "price_min": 3450000,
-  "price_max": 5750000,
-  "down_payment": "1.050.000 TL (%50)",
-  "il": "Ankara",
-  "ilce": "Çubuk",
-  "mahalle": "Esenboğa",
-  "tanitim_cloud_url": "/stream/video/cbvip-prj-30",
-  "thumbnail": "/static/img/video_thumbs/video_thumb_30.jpg",
-  "name": "VIVA - START BRAVO",
-  "drive_vid_id": "1ltgRxCObY09eLwCbdaPPAobGs44D7VCf",
-  "drive_pdf_id": "1YwzKSI7vJUv6syUQeOye6PYshUxSTwrw",
-  "installment_terms": "12-18 Ay Taksit",
-  "monthly_installment": 58000,
-  "delivery_months": 18,
-  "ada_no": "190110",
-  "parsel_no": "3",
-  "tkgm_verified": true,
-  "category": "Markalı Konut Projesi",
-  "sales_highlights": "Protokol yolu üzerinde, havalimanı ve üniversite aksı arasında yüksek primli.",
-  "delivery_display": "18 Ay Teslim",
-  "description": "Protokol yolu üzerinde, havalimanı ve üniversite aksı arasında yüksek primli.",
-  "drive_thumbnail": "https://drive.google.com/thumbnail?id=1xH56dbDy88oCnQWeDalWWjZV5SlUNi-c&sz=w1000"
- },
- {
   "id": "cbvip-prj-8",
   "db_id": 16,
   "title": "MONZA MOON",
@@ -1668,6 +1604,70 @@
   "description": "Çankaya Üniversitesine yürüme mesafesinde, %10 nakit peşin indirimi, tapu devir güvencesi.",
   "price": "₺3.450.000 - ₺6.250.000",
   "drive_thumbnail": "https://drive.google.com/thumbnail?id=1TbNT_lRuAnUPw45u774bkqYDeB5KfR1j&sz=w1000"
+ },
+ {
+  "id": "cbvip-prj-30",
+  "db_id": 18,
+  "title": "VIVA - START BRAVO",
+  "folder_name": "VIVA - START BRAVO",
+  "folder_path": "projeler/VIVA - START BRAVO",
+  "has_presentation": true,
+  "has_video": true,
+  "media_mode": "local",
+  "presentations": [
+   {
+    "filename": "SUNUM - VIVA - START BRAVO eylül.pdf",
+    "url": "/stream/pdf/cbvip-prj-30"
+   },
+   {
+    "filename": "SUNUM - VIVA - START BRAVO.pdf",
+    "url": "/stream/pdf/cbvip-prj-30"
+   }
+  ],
+  "videos": [
+   {
+    "filename": "TANITIM - VIVA - START BRAVO eylül.mp4",
+    "url": "/stream/video/cbvip-prj-30"
+   },
+   {
+    "filename": "SLIDESHOW - VIVA - START BRAVO.mp4",
+    "url": "/stream/video/cbvip-prj-30"
+   },
+   {
+    "filename": "TANITIM - VIVA - START BRAVO.mp4",
+    "url": "/stream/video/cbvip-prj-30"
+   }
+  ],
+  "drive_pdf_preview": "https://drive.google.com/file/d/1YwzKSI7vJUv6syUQeOye6PYshUxSTwrw/preview",
+  "drive_video_preview": "https://drive.google.com/file/d/1ltgRxCObY09eLwCbdaPPAobGs44D7VCf/preview",
+  "price_display": "₺3.600.000 - ₺5.900.000",
+  "price": "₺3.600.000 - ₺5.900.000",
+  "location": "Çubuk, Ankara",
+  "location_full": "Ankara / Çubuk / Protokol Yolu",
+  "room_info": "1+1, 2+1",
+  "price_numeric": 3600000,
+  "price_min": 3600000,
+  "price_max": 5900000,
+  "down_payment": "1.050.000 TL (%50)",
+  "il": "Ankara",
+  "ilce": "Çubuk",
+  "mahalle": "Esenboğa",
+  "tanitim_cloud_url": "/stream/video/cbvip-prj-30",
+  "thumbnail": "/static/img/video_thumbs/video_thumb_30.jpg",
+  "name": "VIVA - START BRAVO",
+  "drive_vid_id": "1ltgRxCObY09eLwCbdaPPAobGs44D7VCf",
+  "drive_pdf_id": "1YwzKSI7vJUv6syUQeOye6PYshUxSTwrw",
+  "installment_terms": "12-18 Ay Taksit",
+  "monthly_installment": 58000,
+  "delivery_months": 18,
+  "ada_no": "190110",
+  "parsel_no": "3",
+  "tkgm_verified": true,
+  "category": "Markalı Konut Projesi",
+  "sales_highlights": "Protokol yolu üzerinde, havalimanı ve üniversite aksı arasında yüksek primli.",
+  "delivery_display": "18 Ay Teslim",
+  "description": "Protokol yolu üzerinde, havalimanı ve üniversite aksı arasında yüksek primli.",
+  "drive_thumbnail": "https://drive.google.com/thumbnail?id=1xH56dbDy88oCnQWeDalWWjZV5SlUNi-c&sz=w1000"
  },
  {
   "id": "cbvip-prj-21",
@@ -2080,10 +2080,10 @@
   "drive_pdf_id": "1QzTr2qFunbLWWC4ZGq2UCFhmvQ7iLKsJ",
   "media_mode": "cloud_preview",
   "name": "NEVA - START BRAVO",
-  "price_display": "₺5.075.000 - ₺6.800.000",
-  "price_numeric": 5075000,
-  "price_min": 5075000,
-  "price_max": 6800000,
+  "price_display": "₺5.225.000 - ₺6.950.000",
+  "price_numeric": 5225000,
+  "price_min": 5225000,
+  "price_max": 6950000,
   "down_payment": "2.450.000 TL (%50)",
   "il": "Ankara",
   "ilce": "Yenimahalle",
@@ -2107,7 +2107,7 @@
   "sales_highlights": "Metro ve Onkoloji Hastanesi yanında, yüksek kira çarpanlı premium kule.",
   "delivery_display": "18 Ay Teslim",
   "description": "Metro ve Onkoloji Hastanesi yanında, yüksek kira çarpanlı premium kule.",
-  "price": "₺5.075.000 - ₺6.800.000",
+  "price": "₺5.225.000 - ₺6.950.000",
   "drive_thumbnail": "https://drive.google.com/thumbnail?id=1axB8jiDXYMSQ2K6AbM1aapxwZBz0uFkV&sz=w1000"
  },
  {
