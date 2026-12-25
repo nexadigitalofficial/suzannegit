@@ -867,11 +867,12 @@
   },
   "VILLA KARAN": {
     "title": "VILLA KARAN",
-    "price_display": "₺5.000.000 - ₺5.550.000",
+    "price_display": "5.000.000 - 5.550.000 TL",
     "price_min": 5000000,
     "price_max": 5550000,
+    "price_numeric": 5000000,
     "down_payment": "2.500.000 TL (%50)",
-    "installment_terms": "24-36 Ay Vade",
+    "installment_terms": "Vadeli Fiyat: 6.240.000 - 6.660.000 TL",
     "delivery_months": 24,
     "teslim_ay": 24,
     "rooms": [
@@ -880,14 +881,15 @@
     "room_types": [
       "3+1"
     ],
-    "description": "GİRİŞ - YOL - KUZEY BATI CEPHE YÖNÜ | YOL - KUZEY DOĞU CEPHE YÖNÜ | YOL - GÜNEY BATI CEPHE YÖNÜ 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 3+1 | 3+1 | 3+1 | 3+1 | 3+1 | 3+1 | 3+1 | 3+1 | 3+1 | 3+1 | 3+1 6.480.000 ₺ | 6.300.000 ₺ | 6.240.000 ₺ | 6.300.000 ₺ | 6.240.000 ₺ | 6.300.000 ₺ | 6.240.000 ₺ | 6.300.000 ₺ | 6.24",
+    "description": "3+1 konseptli Villa Karan projesi. Peşin satış fiyatları 5.000.000 - 5.550.000 TL, vadeli satış fiyatları 6.240.000 - 6.660.000 TL aralığındadır. Medya ve klasör bağlantısı yenilenene kadar vitrinden gizlenmiştir.",
     "chunk_count": 2
   },
   "VALENS ÇAKIRLAR": {
     "title": "VALENS ÇAKIRLAR",
-    "price_display": "₺3.700.000 - ₺6.775.000",
+    "price_display": "3.700.000 - 6.775.000 TL",
     "price_min": 3700000,
     "price_max": 6775000,
+    "price_numeric": 3700000,
     "down_payment": "1.850.000 TL (%50)",
     "installment_terms": "24-36 Ay Vade",
     "delivery_months": 24,
@@ -900,7 +902,7 @@
       "1+1",
       "2+1"
     ],
-    "description": "--- Sayfa / Tablo: PEŞİN - SATIŞ TAKİP LİSTESİ --- 63449 ADA 6 PARSEL KAT PAYLAŞIM LİSTESİ KOMŞU PARSEL | KOMŞU PARSEL ÜST YOL | ALT YOL | ÜST YOL | ALT YOL 108 | 114 | 92 | 93 | B BLOK 4.KAT | 99 | 100 1+1 | 109 | 110 | 111 | 112 | 113 | 1+1 | 1+1 | 1+1 | 1+1 | 1+1 SATILDI | 1+1 | 1+1 | 1+1 | 1+1 | 1+1 | SATILDI | SAT",
+    "description": "Ankara Yenimahalle Çakırlar'da 63449 Ada / 6 Parsel üzerinde modern mimariyle geliştirilen Valens Çakırlar; 45 m² 1+1 ve 70 m² 2+1 daire seçenekleri, kapalı otoparkı, geniş peyzaj alanları, yerden ısıtma sistemi ve sosyal donatılarıyla konforlu bir yaşam ve yatırım projesidir.",
     "chunk_count": 80
   },
   "NOA ANKARA": {

@@ -1019,5 +1019,41 @@
     "drive_pdf_preview": "https://drive.google.com/file/d/1SRLIhe1JdRE2K5yEXLQzZZPMBb5438B0/preview",
     "drive_pdf_id": "1SRLIhe1JdRE2K5yEXLQzZZPMBb5438B0",
     "description": "Ankara Sincan Saraycık'ta Uluç Ali Paşa Bulvarı cepheli 102186 Ada / 2 Parsel üzerinde yükselen NOA Ankara; Demirok Group, Günka Yapı A.Ş., Tezgel Kom. Ltd. Şti. ve Başdaş Otomotiv iş ortaklığı tarafından geliştirilen 4 bloklu modern karma yaşam projesidir. 1+1, 2+1 (açık/kapalı mutfak) ve teraslı/verandalı daire seçenekleri; ticaret meydanı, cadde dükkanları, kapalı yüzme havuzu, çocuk oyun alanları, peyzaj ve açık/kapalı otoparkıyla konut ve ticareti bir arada sunar."
+  },
+  "VALENS ÇAKIRLAR": {
+    "title": "VALENS ÇAKIRLAR",
+    "name": "VALENS ÇAKIRLAR",
+    "price_display": "3.700.000 - 6.775.000 TL",
+    "price_min": 3700000,
+    "price_max": 6775000,
+    "price_numeric": 3700000,
+    "down_payment": "1.850.000 TL (%50)",
+    "installment_terms": "24-36 Ay Vade",
+    "monthly_installment": 0,
+    "room_info": "1+1 (45 m²), 2+1 (70 m²)",
+    "rooms": [
+      "1+1",
+      "2+1"
+    ],
+    "delivery_months": 24,
+    "delivery_display": "24 Ay / Sözleşme Planı",
+    "il": "Ankara",
+    "ilce": "Yenimahalle",
+    "mahalle": "Çakırlar",
+    "location": "Çakırlar, Ankara",
+    "location_full": "Ankara / Yenimahalle / Çakırlar",
+    "ada_no": "63449",
+    "parsel_no": "6",
+    "tkgm_verified": false,
+    "category": "Markalı Konut Projesi",
+    "sales_highlights": "63449 Ada / 6 Parsel • A ve B Blok • 1+1 (45 m²) ve 2+1 (70 m²) daireler • Kapalı otopark, geniş peyzaj alanları, yerden ısıtma sistemi, sosyal donatılar.",
+    "thumbnail": "https://drive.google.com/thumbnail?id=1z3A4A5qWqazee4MpWcfCYYsUOHCb8INR&sz=w1000",
+    "image": "https://drive.google.com/thumbnail?id=1z3A4A5qWqazee4MpWcfCYYsUOHCb8INR&sz=w1000",
+    "drive_thumbnail": "https://drive.google.com/thumbnail?id=1z3A4A5qWqazee4MpWcfCYYsUOHCb8INR&sz=w1000",
+    "drive_video_preview": "https://drive.google.com/file/d/12WOmOmlKs6avXEYMVfFvWXhDY_lJRMF6/preview",
+    "drive_vid_id": "12WOmOmlKs6avXEYMVfFvWXhDY_lJRMF6",
+    "drive_pdf_preview": "https://drive.google.com/file/d/1bjlfFW3iaPygq-UHF8o6o6_lg9fMD5OF/preview",
+    "drive_pdf_id": "1bjlfFW3iaPygq-UHF8o6o6_lg9fMD5OF",
+    "description": "Ankara Yenimahalle Çakırlar'da 63449 Ada / 6 Parsel üzerinde modern mimariyle geliştirilen Valens Çakırlar; 45 m² 1+1 ve 70 m² 2+1 daire seçenekleri, kapalı otoparkı, geniş peyzaj alanları, yerden ısıtma sistemi ve sosyal donatılarıyla konforlu bir yaşam ve yatırım projesidir."
   }
 }
