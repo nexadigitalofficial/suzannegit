@@ -88,6 +88,7 @@ PROJE_SINONIMLERI = {
     "wm prime": "WM - PRIME",
     "wm yaşam": "WM YAŞAM", "wm yasam": "WM YAŞAM", "wm yaşamı": "WM YAŞAM", "wm yasami": "WM YAŞAM", "wm yaşamkent": "WM YAŞAM", "wm": "WM YAŞAM",
     "west point": "WEST POINT", "westpoint": "WEST POINT", "west": "WEST POINT",
+    "noa ankara": "NOA ANKARA", "noa": "NOA ANKARA",
 }
 
 def parse_down_payment_value(dp_raw: str) -> int:

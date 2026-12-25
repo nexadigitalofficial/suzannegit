@@ -64,7 +64,8 @@ _FALLBACK_CANONICAL_MATRIX = """- VIP ÜNİVERSİTE: Başlangıç Fiyatı: 1.350
 - ANGİM BEYTEPE: 4.500.000 TL - 22.890.000 TL (1+1'den 6+1'e, Beytepe / Çankaya).
 - EVART YALIKAVAK: 4.500.000 TL - 6.000.000 TL (1+1 Dubleks Loft, Gündoğan / Bodrum / Muğla).
 - WEST POINT: 1.890.000 TL - 2.590.000 TL (1+1 Daireler, 12.738 m² arsa, açık/kapalı havuz, Osko Yapı, Yukarıyurtçu / Etimesgut / Ankara).
-- WM YAŞAM: 2.999.999 TL (Peşin Tek Fiyat) / 3.300.000 TL - 4.000.000 TL (6-30 Ay Vadeli Seçenekler, 1.499.000 TL'den başlayan peşinat, 1+1 Lüks Daireler, 20.000 m² arsa, WM Proje, Yeni Yaşamkent / Ankara)."""
+- WM YAŞAM: 2.999.999 TL (Peşin Tek Fiyat) / 3.300.000 TL - 4.000.000 TL (6-30 Ay Vadeli Seçenekler, 1.499.000 TL'den başlayan peşinat, 1+1 Lüks Daireler, 20.000 m² arsa, WM Proje, Yeni Yaşamkent / Ankara).
+- NOA ANKARA: 3.450.000 TL - 8.150.000 TL (1+1, 2+1, 2+1 Kapalı Mutfak ve Teraslı; 4 Blok / 397 etiketli bağımsız bölüm, 102186 Ada / 2 Parsel, Uluç Ali Paşa Blv., Saraycık / Sincan / Ankara; Demirok Group, Günka Yapı, Tezgel, Başdaş Otomotiv iş ortaklığı)."""
 
 _matrix_cache = {"text": None, "time": 0}
 
