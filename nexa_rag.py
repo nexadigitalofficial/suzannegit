@@ -66,7 +66,8 @@ _FALLBACK_CANONICAL_MATRIX = """- VIP ÜNİVERSİTE: Başlangıç Fiyatı: 1.350
 - WEST POINT: 1.890.000 TL - 2.590.000 TL (1+1 Daireler, 12.738 m² arsa, açık/kapalı havuz, Osko Yapı, Yukarıyurtçu / Etimesgut / Ankara).
 - WM YAŞAM: 2.999.999 TL (Peşin Tek Fiyat) / 3.300.000 TL - 4.000.000 TL (6-30 Ay Vadeli Seçenekler, 1.499.000 TL'den başlayan peşinat, 1+1 Lüks Daireler, 20.000 m² arsa, WM Proje, Yeni Yaşamkent / Ankara).
 - NOA ANKARA: 3.450.000 TL - 8.150.000 TL (1+1, 2+1, 2+1 Kapalı Mutfak ve Teraslı; 4 Blok / 397 etiketli bağımsız bölüm, 102186 Ada / 2 Parsel, Uluç Ali Paşa Blv., Saraycık / Sincan / Ankara; Demirok Group, Günka Yapı, Tezgel, Başdaş Otomotiv iş ortaklığı).
-- VALENS ÇAKIRLAR: 3.700.000 TL - 6.775.000 TL (1+1 45 m², 2+1 70 m², A ve B Blok, 63449 Ada / 6 Parsel, Çakırlar / Yenimahalle / Ankara)."""
+- VALENS ÇAKIRLAR: 3.700.000 TL - 6.775.000 TL (1+1 45 m², 2+1 70 m², A ve B Blok, 63449 Ada / 6 Parsel, Çakırlar / Yenimahalle / Ankara).
+- MOTTO İNCEK: 3.290.000 TL - 5.315.000 TL (1+1, 2+1, 3+1, 4+1 ve dükkanlar, A-B-C Blok, 29905 Ada / 1 Parsel, Atayıldız Grup, İncek / Gölbaşı / Ankara)."""
 
 _matrix_cache = {"text": None, "time": 0}
 

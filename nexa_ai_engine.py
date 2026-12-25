@@ -90,6 +90,7 @@ PROJE_SINONIMLERI = {
     "west point": "WEST POINT", "westpoint": "WEST POINT", "west": "WEST POINT",
     "noa ankara": "NOA ANKARA", "noa": "NOA ANKARA",
     "valens çakırlar": "VALENS ÇAKIRLAR", "valens cakirlar": "VALENS ÇAKIRLAR", "valens": "VALENS ÇAKIRLAR",
+    "motto incek": "MOTTO İNCEK", "motto inçek": "MOTTO İNCEK", "motto": "MOTTO İNCEK",
 }
 
 def parse_down_payment_value(dp_raw: str) -> int:

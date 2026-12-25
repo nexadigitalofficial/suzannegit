@@ -48,8 +48,10 @@ def is_bad_price_context(text, start, end):
     return bool(BAD_CTX.search(before_on_line) or BAD_CTX.search(after_on_line))
 
 
-def norm_price(raw):
-    """Binlik/ondalık ayraçları Türkçe gayrimenkul formatında normalleştirir."""
+def norm_price(raw, allow_thousands_scale=False):
+    """Binlik/ondalık ayraçları Türkçe gayrimenkul formatında normalleştirir.
+    allow_thousands_scale=True ise Excel satış takip tablolarındaki binlik kısaltmalı
+    değerler (örn. '3.450 ₺' -> 3.450.000 TL) güvenli aralıkta (1.000 - 50.000) otomatik ölçeklenir."""
     s = raw.strip()
     if not s:
         return None
@@ -71,6 +73,8 @@ def norm_price(raw):
         v = float(s)
     except (ValueError, TypeError):
         return None
+    if allow_thousands_scale and 1_000 <= v <= 50_000:
+        v *= 1_000
     if not (100_000 <= v <= 500_000_000):
         return None
     return int(v)
