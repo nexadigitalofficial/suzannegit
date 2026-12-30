@@ -1393,11 +1393,11 @@
   "media_mode": "local",
   "presentations": [],
   "videos": [],
-  "drive_pdf_preview": "",
-  "drive_video_preview": "",
-  "drive_vid_id": "",
-  "drive_pdf_id": "",
-  "thumbnail": "",
+  "drive_pdf_preview": "https://drive.google.com/file/d/12yOBpK-ojxxYVWYUsTpY7-8-m9QAuKPM/preview",
+  "drive_video_preview": "https://drive.google.com/file/d/1ZWwweLu0GiShhQbh-d45_1qb0YNw0zCU/preview",
+  "drive_vid_id": "1ZWwweLu0GiShhQbh-d45_1qb0YNw0zCU",
+  "drive_pdf_id": "12yOBpK-ojxxYVWYUsTpY7-8-m9QAuKPM",
+  "thumbnail": "https://drive.google.com/thumbnail?id=14gnlle6cEOPpvCMDfyek5GwBMaL9E4Dh&sz=w1000",
   "image": "",
   "price_display": "₺3.100.000 - ₺3.700.000",
   "price": "₺3.100.000 - ₺3.700.000",
@@ -1418,7 +1418,8 @@
   "parsel_no": "",
   "tkgm_verified": false,
   "category": "Markalı Konut Projesi",
-  "description": ""
+  "description": "",
+  "drive_thumbnail": "https://drive.google.com/thumbnail?id=14gnlle6cEOPpvCMDfyek5GwBMaL9E4Dh&sz=w1000"
  },
  {
   "id": "cbvip-prj-29",
